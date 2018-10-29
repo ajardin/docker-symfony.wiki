@@ -1,7 +1,3 @@
-# Docker for Symfony [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
-This repository allows the creation of a Docker environment that meets
-[Symfony requirements](https://symfony.com/doc/current/reference/requirements.html).
-
 **What you will find here is an environment designed to simplify the development workflow when working with a Symfony
 application. Thus, some services or configurations are not suitables for a production usage.**
 
