@@ -14,4 +14,4 @@ $ composer require --dev ajardin/docker-symfony
 
 You have now a `docker` directory inside your project! 
 
-Several ways to customize the environment are displayed once the installation is completed. You can find more details about them on the dedicated page.
+Several ways to customize the environment are displayed once the installation is completed. You can find more details about them on the [dedicated page](https://github.com/ajardin/docker-symfony/wiki/Configuration).
