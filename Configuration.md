@@ -20,7 +20,8 @@ And to manage the Docker environment from the project directory:
 * If you already have a **Makefile** in your project, copy the content of the `docker/Makefile.sample` file at the top of it.
 * If you do not already have a **Makefile**, copy the `docker/Makefile.sample` file in your project and remove the extension.
 
-### 🚀 **That's all!** ✨  
+🚀 **That's all!** ✨  
+
 Here are several commands that you can now use from your project directory.
 
 ```
