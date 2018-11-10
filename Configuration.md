@@ -3,14 +3,11 @@
 You can edit the environment variables that will be used inside your containers by editing the `.env`. Exactly like what you are used to do with a Symfony application.
 
 ## Nginx configuration
-
-There are two files inside the `nginx/conf.d/` directory:
-* `symfony.conf` contains the default configuration for PHP-FPM, and also a commented configuration that you can use to configure your own host. To do that, copy it inside a new file called `custom.conf` in the same directory. You are free to do whatever you want with this file. Just remember to restart the environment when a change is performed.
-* `symfony.conf.sample` contains a default configuration for a Symfony application. It's designed to be included by another configuration, like the one described in `symfony.conf`. It was built from the Symfony recommendations.
+The `nginx/conf.d/symfony.conf.sample` file is built from the Symfony recommendations and contains a default configuration. It will be copied to `nginx/conf.d/custom.conf`, and used as the default configuration when you start using the environment. You can edit the copy as you want.
 
 ## PHP configuration
 
-The `php/conf.d/custom.ini` was also built from the Symfony recommendations. It improves the global performances of the application in a development context. Send us a pull request if you want to modify something inside.
+The `php/conf.d/custom.ini` is also built from the Symfony recommendations. It improves the global performances of the application in a development context. Send us a pull request if you want to modify something inside.
 
 ## Makefile
 
@@ -18,7 +15,7 @@ One of the main features of this project is the ability to manage the environmen
 
 And to manage the Docker environment from the project directory:
 * If you already have a **Makefile** in your project, copy the content of the `docker/Makefile.sample` file at the top of it.
-* If you do not already have a **Makefile**, copy the `docker/Makefile.sample` file in your project and remove the extension.
+* If you do not already have a **Makefile**, the `docker/Makefile.sample` file will be installed in your project.
 
 🚀 **That's all!** ✨  
 
