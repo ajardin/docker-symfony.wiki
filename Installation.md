@@ -5,7 +5,7 @@
 
 ## Add the package to development dependencies
 
-This Docker environment is available as a Composer package, and thus, can be retrieved like a PHP dependency. And thanks to Symfony Flex and the [repository recipe](https://github.com/symfony/recipes-contrib/tree/master/ajardin/docker-symfony/0.1), the installation process is almost fully automated.
+This Docker environment is available as a Composer package, and thus, can be retrieved like a PHP dependency. And thanks to Symfony Flex and the [repository recipe](https://github.com/symfony/recipes-contrib/tree/master/ajardin/docker-symfony/0.2), the installation process is almost fully automated.
 
 ```
 $ composer config extra.symfony.allow-contrib true
