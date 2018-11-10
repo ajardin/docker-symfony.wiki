@@ -14,8 +14,8 @@ $ composer require --dev ajardin/docker-symfony
 
 🚀 **That's all!** ✨  
 
-You have now a `docker` directory inside your project! 
-Here are several commands that you can now use from your project directory.
+## Usage
+You have now a `docker` directory inside your project. Here are several commands that you can now use from your project directory.
 
 ```
 $ make
