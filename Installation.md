@@ -14,4 +14,4 @@ $ composer require --dev ajardin/docker-symfony
 
 🚀 **That's all!** ✨  
 
-You have now a `docker` directory inside your project.
+Now you have a `docker` directory inside your project.
