@@ -2,13 +2,13 @@
 application. Thus, some services or configurations are not suitables for a production usage.**
 
 ## Architecture
-![Architecture overview](docs/architecture.png "Architecture")
+![Architecture overview](https://raw.githubusercontent.com/ajardin/docker-symfony/master/docs/architecture.png "Architecture")
 
 ## Services
 * `blackfire`: [blackfire/blackfire:latest](https://hub.docker.com/r/blackfire/blackfire/) image (application profiling).
 * `maildev`: [djfarrelly/maildev:latest](https://hub.docker.com/r/djfarrelly/maildev/) (emails testing).
-* `nginx`: [nginx:1.15-alpine](nginx/Dockerfile) custom image with HTTPS (web server).
-* `php`: [php:7.2-fpm-alpine](php/Dockerfile) custom image with additional extensions and Composer.
+* `nginx`: [nginx:1.15-alpine](https://github.com/ajardin/docker-symfony/blob/master/nginx/Dockerfile) custom image with HTTPS (web server).
+* `php`: [php:7.2-fpm-alpine](https://github.com/ajardin/docker-symfony/blob/master/php/Dockerfile) custom image with additional extensions and Composer.
 * `postgres`: [postgres:10-alpine](https://hub.docker.com/_/postgres/) image (database).
 
 And more to come...
